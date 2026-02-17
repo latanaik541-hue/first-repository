@@ -1,0 +1,25 @@
+*{
+    div{
+        border:2px solid blue;
+    }
+}
+.main{
+    max-width: 700;
+    height: 500;
+    display:flex;
+    padding:20px;
+}
+.left{
+    flex:1;
+    display: flex;
+    flex-direction: column;
+}
+.top{
+    flex:1;
+}
+.bottom{
+    flex:1;
+}
+.right{
+    flex:1;
+}

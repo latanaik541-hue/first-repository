@@ -1,0 +1,30 @@
+*{
+    div{
+        border:2px solid blue;
+    }
+}
+.main{
+    border:2px solid red;
+    max-width: 700px;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+}
+.left{
+    flex:1;
+    display: flex;
+    flex-direction: column;
+
+.top{
+    flex:1;
+} 
+.bottom{
+    flex:1;
+}   
+}
+.middle{
+    flex:1;
+}
+.right{
+    felx:1;
+}
